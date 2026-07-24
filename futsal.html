@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';</script>
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'; document.documentElement.classList.add('js-transitions');</script>
 </head>
 <body>
 
@@ -231,6 +231,7 @@
   <script src="nav.js" defer></script>
   <script src="search.js" defer></script>
   <script src="sw-register.js" defer></script>
+  <script src="transitions.js" defer></script>
 
 </body>
 </html>

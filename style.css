@@ -38,7 +38,25 @@ body {
   font-weight: 400;
   line-height: 1.9;
   -webkit-font-smoothing: antialiased;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, opacity 0.22s ease;
+}
+
+/* Page fade transition: only kicks in once transitions.js has confirmed
+   JS is running (via the .js-transitions class set synchronously in
+   <head>), so a no-JS visitor always sees the page at full opacity. */
+html.js-transitions body {
+  opacity: 0;
+}
+
+html.js-transitions body.is-loaded {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-transitions body {
+    opacity: 1;
+    transition: none;
+  }
 }
 
 a {
