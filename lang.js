@@ -93,7 +93,11 @@ window.TRANSLATIONS = {
     'making.p3': '制作はまず環境構築から始め、プロフィールと趣味を紹介する基本的なページを作って公開しました。そこから見返したりフィードバックをもらったりしながら少しずつ改善を重ね、途中でデザインを今のような雑誌風のスタイルに刷新しました。その後もスクロールアニメーションやダークモード、サイト内検索、PWA対応など、思いついた機能を一つずつ追加してきました。',
     'making.p4': '実際に手を動かしてみると、コードが読めなくても「何を実現したいか」を言葉にできれば形にできることに驚きました。一方で、公開してから気づく不具合や見た目の崩れも多く、思った通りに動かないときにどう伝えれば直してもらえるかを試行錯誤する中で、要望を具体的に言葉にする力も少しずつ身についてきた気がします。これからも、このサイト自体を育てながら少しずつ学んでいきたいと思っています。',
     'making.shareXHref': 'https://twitter.com/intent/tweet?url=https%3A%2F%2Fmatatabi3126.github.io%2Fmy-first-site%2Fmaking.html&text=Claude%20Code%E3%81%A7%E3%81%93%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F%E9%81%8E%E7%A8%8B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%8B%E3%82%89%E3%81%AE%E5%88%B6%E4%BD%9C%E8%A8%98%E9%8C%B2%E3%81%A7%E3%81%99%E3%80%82',
-    'making.shareLineHref': 'https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fmatatabi3126.github.io%2Fmy-first-site%2Fmaking.html&text=Claude%20Code%E3%81%A7%E3%81%93%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F%E9%81%8E%E7%A8%8B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%8B%E3%82%89%E3%81%AE%E5%88%B6%E4%BD%9C%E8%A8%98%E9%8C%B2%E3%81%A7%E3%81%99%E3%80%82'
+    'making.shareLineHref': 'https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fmatatabi3126.github.io%2Fmy-first-site%2Fmaking.html&text=Claude%20Code%E3%81%A7%E3%81%93%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F%E9%81%8E%E7%A8%8B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%8B%E3%82%89%E3%81%AE%E5%88%B6%E4%BD%9C%E8%A8%98%E9%8C%B2%E3%81%A7%E3%81%99%E3%80%82',
+
+    'error.title': '404 - caccio',
+    'error.message': 'お探しのページが見つかりませんでした。URLが正しいかご確認いただくか、ナビゲーションの検索からお探しのページを見つけてください。',
+    'error.homeLink': 'トップページへ戻る'
   },
 
   en: {
@@ -190,7 +194,11 @@ window.TRANSLATIONS = {
     'making.p3': "I started by setting up my environment, then built and published a basic page introducing my profile and hobbies. From there I kept making small improvements, reviewing it myself and getting feedback, and along the way redesigned it into the magazine-style look it has now. Since then I've kept adding features one at a time as they occurred to me, like scroll animations, dark mode, site search, and PWA support.",
     'making.p4': "Actually getting hands-on, I was surprised that even without being able to read code, putting into words what I wanted to achieve was enough to make it happen. At the same time, I noticed plenty of bugs and layout glitches only after publishing, and through trial and error over how to phrase things so they'd get fixed the way I intended, I feel like I've gradually gotten better at describing what I want in concrete terms. Going forward, I'd like to keep learning little by little as I continue growing this site.",
     'making.shareXHref': 'https://twitter.com/intent/tweet?url=https%3A%2F%2Fmatatabi3126.github.io%2Fmy-first-site%2Fmaking.html&text=Wrote%20about%20how%20I%20built%20this%20site%20with%20Claude%20Code%2C%20a%20build%20log%20starting%20from%20zero%20programming%20experience.',
-    'making.shareLineHref': 'https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fmatatabi3126.github.io%2Fmy-first-site%2Fmaking.html&text=Wrote%20about%20how%20I%20built%20this%20site%20with%20Claude%20Code%2C%20a%20build%20log%20starting%20from%20zero%20programming%20experience.'
+    'making.shareLineHref': 'https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fmatatabi3126.github.io%2Fmy-first-site%2Fmaking.html&text=Wrote%20about%20how%20I%20built%20this%20site%20with%20Claude%20Code%2C%20a%20build%20log%20starting%20from%20zero%20programming%20experience.',
+
+    'error.title': '404 - caccio',
+    'error.message': "We couldn't find the page you were looking for. Please double-check the URL, or use the search icon in the navigation to find what you need.",
+    'error.homeLink': 'Back to Home'
   }
 };
 

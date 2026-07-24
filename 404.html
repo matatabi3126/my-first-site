@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BBK461X2P7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BBK461X2P7');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#a63d40">
+<title data-i18n="error.title">404 - caccio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content" data-i18n="common.skipLink">本文へスキップ</a>
+
+  <div class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html">CACCIO</a>
+      <nav class="masthead-nav">
+        <div class="nav-links" id="nav-links">
+          <a href="index.html">Profile</a>
+          <a href="futsal.html">Futsal</a>
+          <a href="f1.html">F1</a>
+          <a href="camp.html">Camp</a>
+          <a href="making.html">Making</a>
+        </div>
+        <button type="button" class="icon-button search-toggle" aria-expanded="false" aria-controls="search-panel" aria-label="サイト内検索を開く" data-i18n-aria-label="common.searchToggleLabel">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="15" y1="15" x2="20" y2="20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div class="lang-toggle" role="group" aria-label="言語切り替え" data-i18n-aria-label="common.langToggleLabel">
+          <button type="button" class="lang-option" data-lang="ja" aria-pressed="true">JP</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="ダークモードを切り替える" data-i18n-aria-label="common.themeToggleLabel">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <line x1="12" y1="2.5" x2="12" y2="5"/>
+              <line x1="12" y1="19" x2="12" y2="21.5"/>
+              <line x1="2.5" y1="12" x2="5" y2="12"/>
+              <line x1="19" y1="12" x2="21.5" y2="12"/>
+              <line x1="4.9" y1="4.9" x2="6.6" y2="6.6"/>
+              <line x1="17.4" y1="17.4" x2="19.1" y2="19.1"/>
+              <line x1="4.9" y1="19.1" x2="6.6" y2="17.4"/>
+              <line x1="17.4" y1="6.6" x2="19.1" y2="4.9"/>
+            </g>
+          </svg>
+        </button>
+        <button type="button" class="icon-button nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="メニューを開く" data-i18n-aria-label="common.navToggleLabel">
+          <svg class="icon-bars" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="4" y1="17" x2="20" y2="17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div class="search-panel" id="search-panel" hidden>
+          <div class="search-panel-inner">
+            <input type="search" class="search-input" placeholder="サイト内を検索" aria-label="サイト内検索" data-i18n-placeholder="common.searchPlaceholder" data-i18n-aria-label="common.searchLabel">
+            <button type="button" class="search-close" aria-label="検索を閉じる" data-i18n-aria-label="common.searchCloseLabel">&times;</button>
+          </div>
+          <ul class="search-results"></ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+  <header class="wrap cover reveal">
+    <span class="kicker">Error</span>
+    <h1 class="cover-title">404</h1>
+    <p class="error-message" data-i18n="error.message">
+      お探しのページが見つかりませんでした。URLが正しいかご確認いただくか、ナビゲーションの検索からお探しのページを見つけてください。
+    </p>
+    <div class="error-actions">
+      <a class="error-home-link" href="index.html" data-i18n="error.homeLink">トップページへ戻る</a>
+    </div>
+  </header>
+
+  </main>
+
+  <footer class="wrap site-footer">
+    &copy; 2026 caccio
+  </footer>
+
+  <script src="lang.js" defer></script>
+  <script src="scroll-animate.js" defer></script>
+  <script src="theme.js" defer></script>
+  <script src="nav.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="sw-register.js" defer></script>
+
+</body>
+</html>
