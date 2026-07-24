@@ -97,7 +97,18 @@ window.TRANSLATIONS = {
 
     'error.title': '404 - caccio',
     'error.message': 'お探しのページが見つかりませんでした。URLが正しいかご確認いただくか、ナビゲーションの検索からお探しのページを見つけてください。',
-    'error.homeLink': 'トップページへ戻る'
+    'error.homeLink': 'トップページへ戻る',
+
+    'contact.title': 'Contact - caccio',
+    'contact.ogDescription': 'ご質問やご感想など、お気軽にお問い合わせください。',
+    'contact.intro': 'ご質問やご感想などございましたら、以下のフォームからお気軽にご連絡ください。',
+    'contact.nameLabel': 'お名前',
+    'contact.emailLabel': 'メールアドレス',
+    'contact.messageLabel': 'お問い合わせ内容',
+    'contact.submitLabel': '送信する',
+    'contact.submitLabelSending': '送信中…',
+    'contact.successMessage': '送信しました。ありがとうございます。',
+    'contact.errorMessage': '送信に失敗しました。時間をおいて再度お試しください。'
   },
 
   en: {
@@ -198,7 +209,18 @@ window.TRANSLATIONS = {
 
     'error.title': '404 - caccio',
     'error.message': "We couldn't find the page you were looking for. Please double-check the URL, or use the search icon in the navigation to find what you need.",
-    'error.homeLink': 'Back to Home'
+    'error.homeLink': 'Back to Home',
+
+    'contact.title': 'Contact - caccio',
+    'contact.ogDescription': 'Questions or comments? Feel free to get in touch.',
+    'contact.intro': "If you have any questions or comments, please feel free to reach out using the form below.",
+    'contact.nameLabel': 'Name',
+    'contact.emailLabel': 'Email Address',
+    'contact.messageLabel': 'Message',
+    'contact.submitLabel': 'Send',
+    'contact.submitLabelSending': 'Sending…',
+    'contact.successMessage': 'Thank you! Your message has been sent.',
+    'contact.errorMessage': 'Something went wrong. Please try again later.'
   }
 };
 

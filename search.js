@@ -44,6 +44,15 @@
         ja: 'プログラミングは全くの未経験でしたが、Claude CodeというAIコーディングツールを使い始めたことがきっかけで、このサイトを自分の手で作ってみることにしました。使っている技術はHTML・CSS・JavaScriptといった基本的なWeb技術で、特別なフレームワークは使っていません。バージョン管理にはGitとGitHubを利用し、公開にはGitHub Pagesという無料のホスティングサービスを使っています。制作はまず環境構築から始め、基本的なページを作って公開し、フィードバックをもらいながら改善を重ね、途中でデザインを雑誌風のスタイルに刷新しました。その後もスクロールアニメーションやダークモード、サイト内検索、PWA対応など機能を一つずつ追加してきました。コードが読めなくても実現したいことを言葉にできれば形にできることを学びました。',
         en: "I had zero programming experience, but starting to use an AI coding tool called Claude Code is what got me to try building this site myself. It's built with basic web technology, HTML, CSS, and JavaScript, with no special framework. I use Git and GitHub for version control and GitHub Pages, a free hosting service, to publish it. I started with a basic profile page, then kept improving it with feedback, redesigned it into a magazine style, and added features one at a time: scroll animations, dark mode, site search, PWA support. I learned that even without reading code, putting what you want into words is enough to make it happen."
       }
+    },
+    {
+      url: 'contact.html',
+      title: { ja: 'Contact - caccio', en: 'Contact - caccio' },
+      heading: { ja: 'Contact', en: 'Contact' },
+      content: {
+        ja: 'ご質問やご感想などございましたら、お名前・メールアドレス・お問い合わせ内容を入力してフォームからお気軽にご連絡ください。',
+        en: 'If you have any questions or comments, please feel free to reach out using the contact form with your name, email address, and message.'
+      }
     }
   ];
 

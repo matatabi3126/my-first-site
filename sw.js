@@ -1,4 +1,4 @@
-var CACHE_NAME = 'caccio-site-v6';
+var CACHE_NAME = 'caccio-site-v7';
 
 var PRECACHE_URLS = [
   'index.html',
@@ -6,6 +6,7 @@ var PRECACHE_URLS = [
   'camp.html',
   'f1.html',
   'making.html',
+  'contact.html',
   'style.css',
   'lang.js',
   'transitions.js',
@@ -15,6 +16,7 @@ var PRECACHE_URLS = [
   'gallery.js',
   'search.js',
   'sw-register.js',
+  'contact.js',
   'favicon.svg',
   'manifest.json',
   'profile.JPG',

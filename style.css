@@ -980,6 +980,98 @@ input:focus-visible,
   color: var(--color-accent);
 }
 
+/* ---------- contact form ---------- */
+
+.contact-intro {
+  max-width: var(--measure);
+  font-size: 1.02rem;
+  line-height: 2;
+}
+
+.contact-form {
+  max-width: var(--measure);
+  margin-top: 1.5rem;
+}
+
+.form-field {
+  margin-bottom: 1.75rem;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-soft);
+}
+
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 0;
+  border: none;
+  border-bottom: 1px solid var(--color-rule);
+  border-radius: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--color-text);
+  resize: vertical;
+}
+
+.form-field textarea {
+  min-height: 8rem;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-bottom-color: var(--color-accent);
+}
+
+.form-submit {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.85rem 2rem;
+  border: 1px solid var(--color-rule);
+  background: transparent;
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.form-submit:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.form-submit:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.form-status {
+  max-width: var(--measure);
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--color-rule);
+  font-size: 0.9rem;
+}
+
+.form-status.is-success {
+  border-color: var(--color-accent);
+}
+
+.form-status.is-error {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
 /* ---------- footer ---------- */
 
 .site-footer {
