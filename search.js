@@ -46,6 +46,15 @@
       }
     },
     {
+      url: 'works.html',
+      title: { ja: 'Works - caccio', en: 'Works - caccio' },
+      heading: { ja: 'Works', en: 'Works' },
+      content: {
+        ja: 'さくらクリニック 個人コンサルタントサイト 森のキャンプフェスタ 2026 これまでに制作したポートフォリオサイトを紹介します。清潔感・安心感を意識した医療機関サイト、信頼感を重視したコンサルタントサイト、自然を感じる配色のランディングページです。',
+        en: 'Sakura Clinic, Personal Consultant Site, and Forest Camp Festival 2026. This page introduces portfolio sites I have made so far, including a medical site, a consultant site, and a nature-inspired landing page.'
+      }
+    },
+    {
       url: 'contact.html',
       title: { ja: 'Contact - caccio', en: 'Contact - caccio' },
       heading: { ja: 'Contact', en: 'Contact' },

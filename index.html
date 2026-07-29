@@ -45,6 +45,7 @@
           <a href="f1.html">F1</a>
           <a href="camp.html">Camp</a>
           <a href="making.html">Making</a>
+          <a href="works.html">Works</a>
           <a href="contact.html">Contact</a>
         </div>
         <button type="button" class="icon-button search-toggle" aria-expanded="false" aria-controls="search-panel" aria-label="サイト内検索を開く" data-i18n-aria-label="common.searchToggleLabel">
@@ -53,27 +54,29 @@
             <line x1="15" y1="15" x2="20" y2="20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
           </svg>
         </button>
-        <div class="lang-toggle" role="group" aria-label="言語切り替え" data-i18n-aria-label="common.langToggleLabel">
-          <button type="button" class="lang-option" data-lang="ja" aria-pressed="true">JP</button>
-          <span class="lang-sep">/</span>
-          <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
+        <div class="nav-controls">
+          <div class="lang-toggle" role="group" aria-label="言語切り替え" data-i18n-aria-label="common.langToggleLabel">
+            <button type="button" class="lang-option" data-lang="ja" aria-pressed="true">JP</button>
+            <span class="lang-sep">/</span>
+            <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="ダークモードを切り替える" data-i18n-aria-label="common.themeToggleLabel">
+            <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                <line x1="12" y1="2.5" x2="12" y2="5"/>
+                <line x1="12" y1="19" x2="12" y2="21.5"/>
+                <line x1="2.5" y1="12" x2="5" y2="12"/>
+                <line x1="19" y1="12" x2="21.5" y2="12"/>
+                <line x1="4.9" y1="4.9" x2="6.6" y2="6.6"/>
+                <line x1="17.4" y1="17.4" x2="19.1" y2="19.1"/>
+                <line x1="4.9" y1="19.1" x2="6.6" y2="17.4"/>
+                <line x1="17.4" y1="6.6" x2="19.1" y2="4.9"/>
+              </g>
+            </svg>
+          </button>
         </div>
-        <button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="ダークモードを切り替える" data-i18n-aria-label="common.themeToggleLabel">
-          <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-            <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-            <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-              <line x1="12" y1="2.5" x2="12" y2="5"/>
-              <line x1="12" y1="19" x2="12" y2="21.5"/>
-              <line x1="2.5" y1="12" x2="5" y2="12"/>
-              <line x1="19" y1="12" x2="21.5" y2="12"/>
-              <line x1="4.9" y1="4.9" x2="6.6" y2="6.6"/>
-              <line x1="17.4" y1="17.4" x2="19.1" y2="19.1"/>
-              <line x1="4.9" y1="19.1" x2="6.6" y2="17.4"/>
-              <line x1="17.4" y1="6.6" x2="19.1" y2="4.9"/>
-            </g>
-          </svg>
-        </button>
         <button type="button" class="icon-button nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="メニューを開く" data-i18n-aria-label="common.navToggleLabel">
           <svg class="icon-bars" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
@@ -167,6 +170,13 @@
       <li class="toc-item reveal">
         <span class="toc-num">04</span>
         <div class="toc-body">
+          <a href="works.html" data-i18n="index.tocWorksTitle">Works</a>
+          <p data-i18n="index.tocWorksDesc">これまでに制作したポートフォリオサイトを紹介しています。</p>
+        </div>
+      </li>
+      <li class="toc-item reveal">
+        <span class="toc-num">05</span>
+        <div class="toc-body">
           <a href="making.html">Making</a>
           <p data-i18n="index.tocMakingDesc">Claude Codeを使って、このサイトを作った過程を紹介しています。</p>
         </div>
@@ -186,6 +196,7 @@
       <li><time datetime="2026-07-18">2026.07.18</time><span data-i18n="index.update5">イラストギャラリーを追加しました</span></li>
       <li><time datetime="2026-07-18">2026.07.18</time><span data-i18n="index.update6">ハンバーガーメニューを追加しました</span></li>
       <li><time datetime="2026-07-18">2026.07.18</time><span data-i18n="index.update7">OGP設定を追加しました</span></li>
+      <li><time datetime="2026-07-29">2026.07.29</time><span data-i18n="index.update8">Worksページを追加しました</span></li>
     </ul>
   </section>
 
@@ -207,6 +218,26 @@
             data-lang="ja"
             crossorigin="anonymous"
             async>
+    </script>
+    <p class="comments-fallback" id="comments-fallback" hidden data-i18n="common.commentsFallback">コメント欄の読み込みに失敗しました。しばらくしても表示されない場合は、GitHub Discussions の設定をご確認ください。</p>
+    <script>
+      window.addEventListener('load', function () {
+        var fallback = document.getElementById('comments-fallback');
+        if (!fallback) return;
+        var timer = window.setTimeout(function () {
+          if (!document.querySelector('.comments iframe')) {
+            fallback.hidden = false;
+          }
+        }, 6000);
+        window.addEventListener('error', function (event) {
+          if (!fallback.hidden && event.target && event.target.src && event.target.src.indexOf('giscus') !== -1) {
+            fallback.hidden = false;
+          }
+        }, true);
+        window.addEventListener('beforeunload', function () {
+          window.clearTimeout(timer);
+        });
+      });
     </script>
   </section>
 
